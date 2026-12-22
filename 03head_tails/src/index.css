@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: #090d19;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/* Coin animation */
+@keyframes coinFlip {
+  0% {
+    transform: rotateY(0deg) rotateX(0deg);
+  }
+
+  50% {
+    transform: rotateY(900deg) rotateX(180deg);
+  }
+
+  100% {
+    transform: rotateY(1800deg) rotateX(360deg);
+  }
+}
+
+.animate-spin {
+  animation: coinFlip 0.7s ease-in-out;
+}
+
+/* Desktop single screen */
+@media (min-width: 768px) {
+  #root {
+    height: 100vh;
+    overflow: hidden;
+  }
+}
+
+/* Smaller laptop screens */
+@media (max-height: 750px) and (min-width: 768px) {
+  main > header {
+    margin-bottom: 16px;
+  }
+
+  main > header h1 {
+    font-size: 42px;
+  }
+
+  main > section {
+    padding: 20px 26px;
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 767px) {
+  body {
+    overflow-y: auto;
+  }
+
+  #root {
+    height: auto;
+    min-height: 100vh;
+  }
+}
