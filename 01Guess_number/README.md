@@ -1,16 +1,52 @@
-# React + Vite
+# 🎯 Number Guessing Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and fun number guessing game built with React and Vite.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This is one of my mini projects that I built while learning React.
 
-## React Compiler
+The game generates a random number, and the player has to guess it. After every guess, the game gives a hint telling whether the guessed number is too high or too low.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The goal is to find the correct number in as few attempts as possible!
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Generates a random number.
+- Gives hints after every guess.
+- Keeps track of attempts.
+- Simple and interactive UI.
+- Allows you to play again.
+
+## Built With
+
+- React
+- JavaScript
+- CSS
+- Vite
+
+## How to Run Locally
+
+1. Clone this repository.
+2. Open the project folder in your terminal.
+3. Install the dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## What I Learned
+
+While building this project, I got some hands-on practice with React, handling user input, managing state, and connecting game logic with the UI.
+
+---
+
+More mini projects coming as I continue learning and building! 🚀
